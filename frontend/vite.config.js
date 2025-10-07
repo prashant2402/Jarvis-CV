@@ -1,0 +1,14 @@
+import { defineConfig } from "vite";
+import react from "@vitejs/plugin-react";
+
+// https://vitejs.dev/config/
+export default defineConfig({
+  plugins: [react()],
+  server: {
+    port: 5173, // default dev port
+  },
+  base: './',  // Use relative paths
+  build: {
+    outDir: 'dist'
+  }
+});

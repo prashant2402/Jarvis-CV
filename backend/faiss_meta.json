@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "metadata": {
+      "job_title": "Senior ML Engineer",
+      "logistics": "",
+      "job_type": "",
+      "salary": "",
+      "must_have": [
+        "Python",
+        "Kafka",
+        "Docker",
+        "Apache Flink",
+        "Airflow",
+        "Databricks",
+        "PyTorch",
+        "Scikit-learn",
+        "MLFlow",
+        "Pandas"
+      ],
+      "nice_to_have": [
+        "Kotlin",
+        "Rust"
+      ]
+    }
+  }
+]

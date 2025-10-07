@@ -1,0 +1,55 @@
+{
+  "name": "jarvis-cv",
+  "version": "1.0.0",
+  "main": "main.js",
+  "author": "Prashant Pagolu",
+  "license": "MIT",
+  "description": "AI-powered CV assistant desktop application",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder",
+    "build:mac": "electron-builder --mac",
+    "build:win": "electron-builder --win",
+    "build:linux": "electron-builder --linux"
+  },
+  "build": {
+    "appId": "com.jarviscv.app",
+    "productName": "Jarvis CV",
+    "asar": true,
+    "asarUnpack": [
+        "frontend/**/*",
+        "backend/**/*"
+    ],
+    "files": [
+      "main.js",
+      "preload.js",
+      "frontend/**/*",
+      "backend/**/*"
+    ],
+    "extraResources": [
+      {
+        "from": "backend",
+        "to": "backend",
+        "filter": [
+          "**/*"
+        ]
+      }
+    ],
+    "mac": {
+      "category": "public.app-category.productivity",
+      "icon": "frontend/assets/jarviscv.icns"
+    },
+    "win": {
+      "target": "nsis",
+      "icon": "frontend/assets/jarviscv.ico"
+    },
+    "linux": {
+      "target": "AppImage",
+      "icon": "frontend/assets/jarviscv.png"
+    }
+  },
+  "devDependencies": {
+    "electron": "^28.3.3",
+    "electron-builder": "^24.13.3"
+  }
+}
